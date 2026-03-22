@@ -50,4 +50,4 @@ The architecture is designed for high performance, fault tolerance, and scalabil
 ---
 
 ## 👨‍💻 Author
-Vairavan M
+Vairamuthu Manikandan
