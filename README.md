@@ -7,6 +7,26 @@ The architecture is designed for high performance, fault tolerance, and scalabil
 
 ---
 
+## 🚀 Key Features
+- High availability using multiple EC2 instances
+- Load balancing with Application Load Balancer
+- Scalable storage using Amazon S3
+- Managed database using Amazon RDS
+- Real-time data analytics pipeline
+- Serverless visualization using QuickSight
+
+## 💡 Use Case
+This architecture can be used for:
+- E-commerce platforms
+- Healthcare data analytics
+- Financial reporting dashboards
+- Large-scale web applications
+
+## 🔐 Security Considerations
+- Use IAM roles for access control
+- Enable HTTPS via CloudFront
+- Store secrets using AWS Secrets Manager
+
 ## 🏗️ Architecture Summary
 
 ### 🌐 Web Application Flow
@@ -44,8 +64,8 @@ The architecture is designed for high performance, fault tolerance, and scalabil
 ---
 
 ## 🔁 Architecture Diagram
+![Architecture Diagram](AWS%203%20tier%20Architecture%20with%20Data%20Analytics.drawio.png)
 
-![Architecture Diagram](architecture.png)
 
 ---
 
